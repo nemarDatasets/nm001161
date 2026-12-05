@@ -1,6 +1,11 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Frontal Cortex Hyperactivation and Gamma Desynchrony in Fragile X Syndrome: Correlates of Auditory Hypersensitivity",
+  "description": "Source-localized EEG recordings from 36 individuals with Fragile X Syndrome and 39 age- and sex-matched typically developing controls, collected during an auditory chirp stimulus task. The data were recorded with 128-channel EEG and localized to 68 cortical nodes of the Desikan-Killiany atlas. They support investigation of frontal cortex hyperactivation, gamma desynchrony and auditory hypersensitivity in Fragile X Syndrome.",
+  "methods_description": "128-channel EEG was recorded during an auditory chirp task (acquired at 1000 Hz per the source record; the converted BIDS sidecar reports a sampling frequency of 500 Hz). Preprocessing included filtering, ICA-based artifact removal and average referencing. Signals were source-localized to 68 Desikan-Killiany cortical nodes with a depth-weighted minimum norm estimate.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Pedapati, Ernest": {
       "orcid": "0000-0002-7954-5104",
@@ -11,54 +16,6 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.14967041",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1101/2024.06.13.598957",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1371/journal.pone.0306157",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001161",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001161",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Frontal Cortex Hyperactivation and Gamma Desynchrony in Fragile X Syndrome: Correlates of Auditory Hypersensitivity",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "4.41 GB (151 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "description": "Deidentified source-localized EEG recordings from 36 individuals with Fragile X Syndrome and 39 age- and sex-matched typically developing controls during an auditory chirp stimulus task. Data derive from 128-channel EEG localized to 68 cortical nodes of the Desikan-Killiany atlas, and support research on neural synchronization and auditory hypersensitivity in FXS. This BIDS deposit converts the original Zenodo release into BrainVision format.",
-  "methods_description": "128-channel EEG was recorded at 1000 Hz during an auditory chirp task. Signals were preprocessed (filtering, ICA artifact removal, average referencing) and source-localized to 68 Desikan-Killiany cortical nodes using a depth-weighted minimum norm estimate.",
   "keywords": [
     {
       "term": "EEG"
@@ -81,5 +38,48 @@
       "term": "source localization"
     }
   ],
-  "source_hash": "3bdb870dc63b377fa5366d11095a6d142fedd98eca32a812d9cdc10f4bf20564"
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.14967041",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1101/2024.06.13.598957",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0306157",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001161",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001161",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "4.41 GB (151 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "5ae27b5453829d7661c3f1c7f1bfd2edd2c34fee03559b1043849abb6b12c863"
 }
