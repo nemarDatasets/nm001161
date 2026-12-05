@@ -1,0 +1,22 @@
+{
+  "Name": "Frontal Cortex Hyperactivation and Gamma Desynchrony in Fragile X Syndrome: Correlates of Auditory Hypersensitivity",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Pedapati, Ernest"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.14967041",
+      "URL": "https://zenodo.org/records/14967041"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1101/2024.06.13.598957",
+    "https://zenodo.org/records/14967041",
+    "https://doi.org/10.1371/journal.pone.0306157"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
