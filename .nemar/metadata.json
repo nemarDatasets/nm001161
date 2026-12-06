@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Frontal Cortex Hyperactivation and Gamma Desynchrony in Fragile X Syndrome: Correlates of Auditory Hypersensitivity",
-  "description": "A source-localized BIDS-EEG derivative of auditory chirp-evoked EEG from 36 individuals with Fragile X Syndrome and 39 age- and sex-matched typically developing controls. Scalp recordings from a 128-channel EGI system were preprocessed and projected onto 68 Desikan-Killiany cortical nodes, then converted to BrainVision format. The data support investigation of frontal cortex hyperactivation and gamma desynchrony as correlates of auditory hypersensitivity in Fragile X Syndrome.",
-  "methods_description": "Scalp EEG was recorded with a 128-channel HydroCel Geodesic Sensor Net and Magstim/EGI NetAmp 400 amplifier at 1000 Hz while participants listened to 200 repetitions of a 2000 ms linearly amplitude-modulated pink-noise chirp (0-100 Hz). Preprocessing included 0.5-120 Hz bandpass and 60 Hz notch filtering, spherical-spline interpolation in BESA, extended-infomax ICA in EEGLAB, average referencing, and epoching into 3250 ms trials resampled to 500 Hz. Depth-weighted minimum-norm source localization was performed in Brainstorm/OpenMEEG with an ICBM152 BEM and parcellated into 68 cortical nodes. Files were converted to BrainVision format using MNE-Python and pybv.",
+  "description": "A source-localized BIDS-EEG derivative of auditory chirp EEG recordings from 36 individuals with Fragile X Syndrome and 39 age- and sex-matched typically developing controls. Scalp EEG was projected onto 68 Desikan-Killiany cortical nodes using depth-weighted minimum-norm estimation, yielding epoched single-trial time series. The dataset supports investigation of frontal cortex hyperactivation and gamma desynchrony as correlates of auditory hypersensitivity in Fragile X Syndrome.",
+  "methods_description": "128-channel HydroCel EGI NetAmp 400 EEG was recorded at 1000 Hz while participants passively listened to 200 repetitions of a 2000 ms linearly amplitude-modulated pink-noise chirp (0-100 Hz). Preprocessing included 0.5-120 Hz bandpass and 60 Hz notch filtering, spherical-spline interpolation in BESA, extended-infomax ICA in EEGLAB, average referencing, and epoching (-500 to 2750 ms, resampled to 500 Hz). Source localization used depth-weighted MNE in Brainstorm/OpenMEEG with an ICBM152 BEM, parcellated into 68 cortical nodes, and exported to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,7 +25,8 @@
     },
     {
       "term": "Fragile X Syndrome",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005600"
     },
     {
       "term": "source localization"
@@ -34,18 +35,10 @@
       "term": "gamma oscillations"
     },
     {
-      "term": "auditory hypersensitivity"
-    },
-    {
       "term": "auditory chirp"
     },
     {
-      "term": "Gamma Rhythm",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Auditory Perception",
-      "subject_scheme": "MeSH"
+      "term": "auditory hypersensitivity"
     }
   ],
   "related_identifiers": [
@@ -57,7 +50,7 @@
     {
       "identifier": "10.1101/2024.06.13.598957",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1371/journal.pone.0306157",
@@ -73,6 +66,18 @@
       "identifier": "https://nemar.org/dataset/nm001161",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "National Institutes of Health",
+      "award_number": "U54HD082008",
+      "award_title": "Fragile X Center"
+    },
+    {
+      "funder_name": "National Institutes of Health",
+      "award_number": "U54HD104461",
+      "award_title": "Fragile X Center"
     }
   ],
   "resource_type_general": "Dataset",
@@ -93,17 +98,5 @@
     ".vmrk",
     ".yml"
   ],
-  "funding_references": [
-    {
-      "funder_name": "National Institutes of Health (NIH)",
-      "award_number": "U54HD082008",
-      "award_title": "Fragile X Center"
-    },
-    {
-      "funder_name": "National Institutes of Health (NIH)",
-      "award_number": "U54HD104461",
-      "award_title": "Fragile X Center"
-    }
-  ],
-  "source_hash": "d982457b2c9a788273083d480070d412358987566aa189e5b5f97762dd0660de"
+  "source_hash": "0c2eaaa0e2ad9fb368959c98ead41b7408abcce2928a8d3e0046dbf5fecfb856"
 }
