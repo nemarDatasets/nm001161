@@ -1,22 +1,41 @@
 {
   "Name": "Frontal Cortex Hyperactivation and Gamma Desynchrony in Fragile X Syndrome: Correlates of Auditory Hypersensitivity",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Pedapati, Ernest"
+    "Ernest V. Pedapati"
   ],
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.14967041",
-      "URL": "https://zenodo.org/records/14967041"
+      "URL": "https://doi.org/10.5281/zenodo.14967041",
+      "Version": "v1"
     }
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0306157",
     "https://doi.org/10.1101/2024.06.13.598957",
-    "https://zenodo.org/records/14967041",
-    "https://doi.org/10.1371/journal.pone.0306157"
+    "https://doi.org/10.5281/zenodo.14967041",
+    "https://github.com/cincibrainlab/vhtp"
   ],
-  "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.3",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "All procedures were approved by the Cincinnati Children’s Hospital Institutional Board (IRB 2015–8425)."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "BESA 6.1 / EEGLAB 2021a / Brainstorm + OpenMEEG (upstream pipeline)",
+      "Description": "128-channel HydroCel EGI NetAmp 400 scalp EEG (1000 Hz, Cz reference) -> 0.5-120 Hz bandpass + 60 Hz notch, BESA spherical-spline interpolation, EEGLAB extended-infomax ICA, average reference, 3250 ms auditory-chirp trials (-500 to 2750 ms, resampled to 500 Hz), and Brainstorm/OpenMEEG depth-weighted MNE source localization parcellated into 68 Desikan-Killiany cortical nodes."
+    },
+    {
+      "Name": "MNE-Python + pybv",
+      "Description": "Upstream source-localized EEGLAB .set files converted to BrainVision (.vhdr/.vmrk/.eeg, IEEE_FLOAT_32) preserving float32 sample values."
+    }
+  ],
+  "Funding": [
+    "National Institutes of Health (NIH) Fragile X Center U54HD082008",
+    "National Institutes of Health (NIH) Fragile X Center U54HD104461"
+  ]
 }

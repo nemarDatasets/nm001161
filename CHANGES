@@ -1,3 +1,9 @@
+1.0.3 2026-12-06
+  - Set DatasetType='derivative' and added GeneratedBy documenting the upstream Magstim/EGI NetAmp 400 (1000 Hz, 128-channel HydroCel GSN) -> BESA/EEGLAB ICA -> Brainstorm/OpenMEEG 68-node Desikan-Killiany cortical source-localization pipeline.
+  - Added verbatim Cincinnati Children's Hospital IRB approval (IRB 2015-8425) from Pedapati et al. (2025, PLOS ONE, doi:10.1371/journal.pone.0306157), standardized SourceDatasets URL to https://doi.org/10.5281/zenodo.14967041 (Version 'v1'), and added CC-BY-4.0 LICENSE.
+  - Updated all 75 *_eeg.json and *_channels.tsv sidecars with Magstim EGI NetAmp 400 acquisition, 60 Hz mains, 0.5-120 Hz bandpass + 60 Hz notch SoftwareFilters, and Desikan-Killiany node descriptions, and reconciled 75 = 36 FXS + 39 TDC in README.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-05
   - README: the EEGLAB-to-BrainVision rewrite is described as preserving signal values to float32 precision (not as signal-identical).
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
