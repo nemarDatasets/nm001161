@@ -1,3 +1,8 @@
+1.0.4 2026-12-06
+  - Renamed task-chirpstpostcomp to task-chirp across all 75 participants and documented the upstream file stem key ('chirp-ST_postcomp' = passive chirp task, single-trial export, post-ICA component removal) in README.
+  - Set RecordingType='epoched' with EpochLength=3.252 (1,626 samples at 500 Hz) in all 75 *_eeg.json sidecars and added 75 *_events.tsv + task-chirp_events.json marking all 10696 concatenated trial boundaries and chirp stimulus onsets.
+  - Set units='n/a' in all 75 *_channels.tsv for the 68 Brainstorm wMNE Desikan-Killiany cortical source nodes, and populated group (FXS/TDC) and sex (M/F) in participants.tsv from upstream chirpsource_grouplist.csv.
+
 1.0.3 2026-12-06
   - Set DatasetType='derivative' and added GeneratedBy documenting the upstream Magstim/EGI NetAmp 400 (1000 Hz, 128-channel HydroCel GSN) -> BESA/EEGLAB ICA -> Brainstorm/OpenMEEG 68-node Desikan-Killiany cortical source-localization pipeline.
   - Added verbatim Cincinnati Children's Hospital IRB approval (IRB 2015-8425) from Pedapati et al. (2025, PLOS ONE, doi:10.1371/journal.pone.0306157), standardized SourceDatasets URL to https://doi.org/10.5281/zenodo.14967041 (Version 'v1'), and added CC-BY-4.0 LICENSE.

@@ -1,5 +1,19 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Unique participant identifier matching upstream D<XXXX>_chirp-ST_postcomp.set"
+  },
+  "sex": {
+    "Description": "Biological sex reported in upstream chirpsource_grouplist.csv",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "group": {
+    "Description": "Diagnostic cohort reported in upstream chirpsource_grouplist.csv",
+    "Levels": {
+      "FXS": "Fragile X Syndrome",
+      "TDC": "Age- and sex-matched typically developing control"
+    }
   }
 }

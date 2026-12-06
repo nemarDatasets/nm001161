@@ -1,0 +1,28 @@
+{
+  "TaskName": "chirp",
+  "Manufacturer": "Magstim EGI",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": {
+    "BandpassAndNotch": {
+      "LowCutoffHz": 0.5,
+      "HighCutoffHz": 120.0,
+      "NotchHz": 60,
+      "Description": "Zero-phase 0.5-120 Hz bandpass + 60 Hz notch, BESA spherical-spline interpolation, EEGLAB extended-infomax ICA, average reference, and Brainstorm/OpenMEEG depth-weighted MNE Desikan-Killiany source localization (resampled to 500 Hz)"
+    }
+  },
+  "RecordingDuration": 627.634,
+  "RecordingType": "epoched",
+  "EEGReference": "average (online reference Cz prior to source localization)",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "68 Desikan-Killiany cortical atlas source nodes (derived from 128-channel HydroCel GSN)",
+  "EEGChannelCount": 68,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Passive listening to 200 diotic 2000 ms auditory chirp stimuli (pink noise amplitude-modulated by a 0-100 Hz linear sinusoid chirp, 65 dB SPL, 1500-2000 ms ISI) while viewing a silent compliance video; stored as 193 concatenated 3.252 s (1,626-sample, -0.500 to +2.752 s) post-ICA Desikan-Killiany cortical source-node epochs at 500 Hz.",
+  "ManufacturersModelName": "NetAmp 400 (128-channel HydroCel Geodesic Sensor Net)",
+  "EpochLength": 3.252
+}

@@ -19,7 +19,7 @@
     "https://doi.org/10.5281/zenodo.14967041",
     "https://github.com/cincibrainlab/vhtp"
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "All procedures were approved by the Cincinnati Children’s Hospital Institutional Board (IRB 2015–8425)."

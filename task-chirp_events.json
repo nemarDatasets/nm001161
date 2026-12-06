@@ -1,0 +1,23 @@
+{
+  "onset": {
+    "Description": "Event onset in seconds relative to the start of the concatenated epoched file.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration in seconds.",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "Zero-based sample index at 500 Hz corresponding to event onset."
+  },
+  "trial_type": {
+    "Description": "Epoch boundary or auditory chirp stimulus marker reconstructed from the fixed 1,626-sample (-500 to +2750 ms) upstream trial structure.",
+    "Levels": {
+      "epoch_start": "Start of a 1,626-sample (3.252 s, -0.500 to +2.752 s) post-ICA single-trial epoch.",
+      "auditory_chirp": "Onset (+0.500 s within each epoch) of the 2.000 s diotic 0-100 Hz amplitude-modulated pink-noise chirp stimulus."
+    }
+  },
+  "value": {
+    "Description": "Sequential epoch index (trial_001..trial_NNN) or stimulus code (chirp_0_100Hz)."
+  }
+}

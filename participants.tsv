@@ -1,76 +1,76 @@
-participant_id
-sub-D0179
-sub-D0199
-sub-D0221
-sub-D0232
-sub-D0255
-sub-D0320
-sub-D0339
-sub-D0366
-sub-D0455
-sub-D0511
-sub-D0536
-sub-D0565
-sub-D0743
-sub-D0750
-sub-D0753
-sub-D0755
-sub-D0826
-sub-D0827
-sub-D0918
-sub-D0979
-sub-D1140
-sub-D1141
-sub-D1178
-sub-D1259
-sub-D1321
-sub-D1327
-sub-D1356
-sub-D1379
-sub-D1401
-sub-D1409
-sub-D1458
-sub-D1486
-sub-D1556
-sub-D1572
-sub-D1622
-sub-D1667
-sub-D1791
-sub-D1804
-sub-D1806
-sub-D1875
-sub-D1966
-sub-D2058
-sub-D2066
-sub-D2150
-sub-D2210
-sub-D2246
-sub-D2274
-sub-D2278
-sub-D2280
-sub-D2302
-sub-D2331
-sub-D2370
-sub-D2417
-sub-D2438
-sub-D2464
-sub-D2530
-sub-D2701
-sub-D2707
-sub-D2709
-sub-D2724
-sub-D2730
-sub-D2804
-sub-D2863
-sub-D3044
-sub-D3089
-sub-D3140
-sub-D3155
-sub-D3160
-sub-D3172
-sub-D3226
-sub-D3246
-sub-D3301
-sub-D3417
-sub-D3423
-sub-D3478
+participant_id	sex	group
+sub-D0179	F	FXS
+sub-D0199	M	TDC
+sub-D0221	M	TDC
+sub-D0232	M	TDC
+sub-D0255	M	TDC
+sub-D0320	M	FXS
+sub-D0339	M	FXS
+sub-D0366	M	FXS
+sub-D0455	F	FXS
+sub-D0511	M	FXS
+sub-D0536	M	FXS
+sub-D0565	F	TDC
+sub-D0743	F	TDC
+sub-D0750	M	TDC
+sub-D0753	M	TDC
+sub-D0755	M	TDC
+sub-D0826	F	FXS
+sub-D0827	M	TDC
+sub-D0918	M	FXS
+sub-D0979	F	TDC
+sub-D1140	F	FXS
+sub-D1141	F	FXS
+sub-D1178	M	TDC
+sub-D1259	F	TDC
+sub-D1321	M	TDC
+sub-D1327	M	FXS
+sub-D1356	M	FXS
+sub-D1379	M	FXS
+sub-D1401	F	TDC
+sub-D1409	M	TDC
+sub-D1458	F	TDC
+sub-D1486	M	TDC
+sub-D1556	F	FXS
+sub-D1572	M	FXS
+sub-D1622	M	TDC
+sub-D1667	M	FXS
+sub-D1791	F	TDC
+sub-D1804	M	FXS
+sub-D1806	M	FXS
+sub-D1875	M	FXS
+sub-D1966	F	TDC
+sub-D2058	M	TDC
+sub-D2066	F	TDC
+sub-D2150	F	TDC
+sub-D2210	M	FXS
+sub-D2246	M	FXS
+sub-D2274	F	TDC
+sub-D2278	F	TDC
+sub-D2280	F	TDC
+sub-D2302	F	FXS
+sub-D2331	F	TDC
+sub-D2370	F	TDC
+sub-D2417	F	FXS
+sub-D2438	F	FXS
+sub-D2464	M	FXS
+sub-D2530	F	FXS
+sub-D2701	M	TDC
+sub-D2707	M	FXS
+sub-D2709	F	FXS
+sub-D2724	M	TDC
+sub-D2730	M	TDC
+sub-D2804	M	TDC
+sub-D2863	M	TDC
+sub-D3044	F	TDC
+sub-D3089	M	FXS
+sub-D3140	M	FXS
+sub-D3155	M	FXS
+sub-D3160	F	FXS
+sub-D3172	M	TDC
+sub-D3226	M	TDC
+sub-D3246	M	TDC
+sub-D3301	M	FXS
+sub-D3417	M	FXS
+sub-D3423	F	TDC
+sub-D3478	F	FXS
