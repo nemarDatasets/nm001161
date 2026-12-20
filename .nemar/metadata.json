@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Frontal Cortex Hyperactivation and Gamma Desynchrony in Fragile X Syndrome: Correlates of Auditory Hypersensitivity",
-  "description": "A source-localized BIDS-EEG derivative of auditory chirp EEG recordings from 36 individuals with Fragile X Syndrome and 39 age- and sex-matched typically developing controls. Scalp EEG was projected onto 68 Desikan-Killiany cortical nodes using depth-weighted minimum-norm estimation, yielding epoched single-trial time series. The dataset supports investigation of frontal cortex hyperactivation and gamma desynchrony as correlates of auditory hypersensitivity in Fragile X Syndrome.",
-  "methods_description": "128-channel HydroCel EGI NetAmp 400 EEG was recorded at 1000 Hz while participants passively listened to 200 repetitions of a 2000 ms linearly amplitude-modulated pink-noise chirp (0-100 Hz). Preprocessing included 0.5-120 Hz bandpass and 60 Hz notch filtering, spherical-spline interpolation in BESA, extended-infomax ICA in EEGLAB, average referencing, and epoching (-500 to 2750 ms, resampled to 500 Hz). Source localization used depth-weighted MNE in Brainstorm/OpenMEEG with an ICBM152 BEM, parcellated into 68 cortical nodes, and exported to BrainVision format.",
+  "description": "A source-localized BIDS-EEG derivative of a passive auditory chirp study in Fragile X Syndrome. It includes 75 participants (36 with FXS, 39 age- and sex-matched typically developing controls) with epoched cortical source time series across 68 Desikan-Killiany nodes. The data support analyses of frontal cortex hyperactivation and gamma desynchrony related to auditory hypersensitivity.",
+  "methods_description": "Scalp EEG was recorded with a 128-channel EGI HydroCel net (NetAmp 400, 1000 Hz) while participants listened to 200 amplitude-modulated pink-noise chirps (2000 ms, 65 dB SPL). Preprocessing included 0.5-120 Hz bandpass and 60 Hz notch filtering, BESA spherical-spline interpolation, extended-infomax ICA in EEGLAB, average referencing, and epoching from -500 to 2750 ms at 500 Hz. Depth-weighted minimum-norm source localization was performed in Brainstorm/OpenMEEG and parcellated into 68 cortical nodes.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,20 +25,37 @@
     },
     {
       "term": "Fragile X Syndrome",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005600"
-    },
-    {
-      "term": "source localization"
-    },
-    {
-      "term": "gamma oscillations"
+      "subject_scheme": "MeSH"
     },
     {
       "term": "auditory chirp"
     },
     {
+      "term": "gamma oscillations"
+    },
+    {
+      "term": "source localization"
+    },
+    {
       "term": "auditory hypersensitivity"
+    },
+    {
+      "term": "source-space EEG"
+    },
+    {
+      "term": "derivative dataset"
+    },
+    {
+      "term": "Desikan-Killiany atlas"
+    },
+    {
+      "term": "auditory steady-state response"
+    },
+    {
+      "term": "intellectual disability"
+    },
+    {
+      "term": "neurodevelopmental disorder"
     }
   ],
   "related_identifiers": [
@@ -50,7 +67,7 @@
     {
       "identifier": "10.1101/2024.06.13.598957",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.1371/journal.pone.0306157",
@@ -70,12 +87,12 @@
   ],
   "funding_references": [
     {
-      "funder_name": "National Institutes of Health",
+      "funder_name": "National Institutes of Health (NIH)",
       "award_number": "U54HD082008",
       "award_title": "Fragile X Center"
     },
     {
-      "funder_name": "National Institutes of Health",
+      "funder_name": "National Institutes of Health (NIH)",
       "award_number": "U54HD104461",
       "award_title": "Fragile X Center"
     }
@@ -98,5 +115,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0c2eaaa0e2ad9fb368959c98ead41b7408abcce2928a8d3e0046dbf5fecfb856"
+  "source_hash": "36031082b6de52abaa062b35f21bf30d84303e2c1c035538acfe642a2ce26bfd"
 }
