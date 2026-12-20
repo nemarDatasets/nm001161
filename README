@@ -20,3 +20,29 @@ Source-localized BIDS-EEG derivative (`BIDS 1.10.0`, `DatasetType: derivative`, 
 - **Associated publications:** Pedapati et al. (2025, *PLOS ONE*, `https://doi.org/10.1371/journal.pone.0306157`); preprint `https://doi.org/10.1101/2024.06.13.598957`.
 - **Licence:** `CC-BY-4.0` (Creative Commons Attribution 4.0 International; see `LICENSE`).
 - **Ethics approvals (`EthicsApprovals`):** `"All procedures were approved by the Cincinnati Children’s Hospital Institutional Board (IRB 2015–8425)."` (verbatim from Materials and methods of Pedapati et al., 2025, `https://doi.org/10.1371/journal.pone.0306157`, `PMC12091838`).
+
+## Directory layout
+
+```
+CHANGES
+LICENSE                         CC-BY-4.0 licence text
+README
+dataset_description.json
+participants.tsv                participant_id, sex, group (75 rows)
+participants.json
+task-chirp_events.json          events.tsv column and trial_type descriptions
+derivatives/
+  neuralreport/                 automated QC report: README.md, summary.json,
+                                dataset_description.json, report.html
+sub-D0179/ ... sub-D3478/       75 participant folders
+  sub-<ID>_scans.tsv
+  eeg/
+    sub-<ID>_task-chirp_eeg.vhdr    BrainVision header
+    sub-<ID>_task-chirp_eeg.vmrk    BrainVision markers
+    sub-<ID>_task-chirp_eeg.eeg     BrainVision data (IEEE_FLOAT_32)
+    sub-<ID>_task-chirp_eeg.json    recording sidecar
+    sub-<ID>_task-chirp_channels.tsv
+    sub-<ID>_task-chirp_events.tsv  epoch_start and auditory_chirp events
+```
+
+Hidden platform metadata (`.bidsignore`, `.gitignore`, `.nemar/`, `.github/`) is not part of the BIDS dataset.

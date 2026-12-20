@@ -1,19 +1,26 @@
-1.0.4 2026-12-06
+1.0.5	2026-12-20
+  - LICENSE replaced with the official NEMAR CC-BY-4.0 publication text (previously an abridged 207-byte notice); matches dataset_description.json License 'CC-BY-4.0'.
+  - README: H1 confirmed identical to dataset_description.json Name; counts confirmed on disk (75 subjects, 75 recordings, 68 channels per recording, 500.0 Hz); added a Directory layout section listing the files present (LICENSE, task-chirp_events.json, participants.json, participants.tsv, derivatives/neuralreport/, sub-*/eeg/).
+  - dataset_description.json Version set to 1.0.5 (was 1.0.4).
+  - CHANGES: version headers normalized to 'X.Y.Z<TAB>YYYY-MM-DD'; removed a doubled word from the 1.0.0 entry.
+  - No sub-*/ recording, sidecar, events, scans or channels file was changed in this release.
+
+1.0.4	2026-12-06
   - Renamed task-chirpstpostcomp to task-chirp across all 75 participants and documented the upstream file stem key ('chirp-ST_postcomp' = passive chirp task, single-trial export, post-ICA component removal) in README.
   - Set RecordingType='epoched' with EpochLength=3.252 (1,626 samples at 500 Hz) in all 75 *_eeg.json sidecars and added 75 *_events.tsv + task-chirp_events.json marking all 10696 concatenated trial boundaries and chirp stimulus onsets.
   - Set units='n/a' in all 75 *_channels.tsv for the 68 Brainstorm wMNE Desikan-Killiany cortical source nodes, and populated group (FXS/TDC) and sex (M/F) in participants.tsv from upstream chirpsource_grouplist.csv.
 
-1.0.3 2026-12-06
+1.0.3	2026-12-06
   - Set DatasetType='derivative' and added GeneratedBy documenting the upstream Magstim/EGI NetAmp 400 (1000 Hz, 128-channel HydroCel GSN) -> BESA/EEGLAB ICA -> Brainstorm/OpenMEEG 68-node Desikan-Killiany cortical source-localization pipeline.
   - Added verbatim Cincinnati Children's Hospital IRB approval (IRB 2015-8425) from Pedapati et al. (2025, PLOS ONE, doi:10.1371/journal.pone.0306157), standardized SourceDatasets URL to https://doi.org/10.5281/zenodo.14967041 (Version 'v1'), and added CC-BY-4.0 LICENSE.
   - Updated all 75 *_eeg.json and *_channels.tsv sidecars with Magstim EGI NetAmp 400 acquisition, 60 Hz mains, 0.5-120 Hz bandpass + 60 Hz notch SoftwareFilters, and Desikan-Killiany node descriptions, and reconciled 75 = 36 FXS + 39 TDC in README.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-12-05
+1.0.2	2026-12-05
   - README: the EEGLAB-to-BrainVision rewrite is described as preserving signal values to float32 precision (not as converted from upstream recordings).
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
 
-1.0.1 2026-12-05
+1.0.1	2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
   - generated factual overview section from dataset metadata.
@@ -22,5 +29,5 @@
   - added factual at-a-glance summary.
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
-1.0.0 2026-12-05
-  - NEMAR BIDS conversion of Frontal Cortex Hyperactivation and Gamma Desynchrony in Fragile X Syndrome: Correlates of Auditory Hypersensitivity (DOI 10.5281/zenodo.14967041): recordings converted converted from upstream recordings.
+1.0.0	2026-12-05
+  - NEMAR BIDS conversion of Frontal Cortex Hyperactivation and Gamma Desynchrony in Fragile X Syndrome: Correlates of Auditory Hypersensitivity (DOI 10.5281/zenodo.14967041): recordings converted from upstream recordings.
