@@ -7,16 +7,13 @@
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
-    "Pedapati, Ernest": {
+    "Ernest V. Pedapati": {
       "orcid": "0000-0002-7954-5104",
       "affiliations": [
         {
           "name": "Cincinnati Children's Hospital Medical Center"
         }
       ]
-    },
-    "Ernest V. Pedapati": {
-      "orcid": "0000-0002-7954-5104"
     }
   },
   "keywords": [
