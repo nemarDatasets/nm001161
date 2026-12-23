@@ -1,3 +1,7 @@
+1.0.7	2026-12-23
+  - The 68 Desikan-Killiany source-node channels are typed MISC (was EEG) in all 75 *_channels.tsv, and EEGChannelCount/MiscChannelCount set to 0/68 (was 68/0) in all 75 *_eeg.json; README notes the channel type (receipt in code/receipts).
+  - Version in dataset_description.json set to 1.0.7 (was 1.0.6).
+
 1.0.6	2026-12-21
   - Aligned CHANGES 1.0.3 IRB reference dash (IRB 2015–8425) with the verbatim approval text in dataset_description.json and README, and clarified the 1.0.0 summary to describe the source-localized derivative time series.
 
