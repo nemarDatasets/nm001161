@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frontal Cortex Hyperactivation and Gamma Desynchrony in Fragile X Syndrome: Correlates of Auditory Hypersensitivity",
-  "description": "A source-localized BIDS-EEG derivative of a passive auditory chirp study in 36 individuals with Fragile X Syndrome and 39 age- and sex-matched typically developing controls. Scalp EEG recorded with a 128-channel HydroCel net was preprocessed and projected to 68 Desikan-Killiany cortical nodes using depth-weighted minimum-norm estimation. The dataset provides 10,696 artifact-free epoched trials across 75 recordings, supporting investigation of frontal hyperactivation and gamma desynchrony related to auditory hypersensitivity.",
-  "methods_description": "Scalp EEG was recorded at 1000 Hz with a 128-channel HydroCel Geodesic Sensor Net and NetAmp 400 amplifier while participants listened to 200 repetitions of a 2000 ms amplitude-modulated pink-noise chirp. Data were bandpass filtered (0.5-120 Hz), notch filtered at 60 Hz, interpolated in BESA, cleaned with extended-infomax ICA in EEGLAB, average-referenced, epoched (-500 to 2750 ms) and resampled to 500 Hz. Source activity was estimated with depth-weighted MNE in Brainstorm/OpenMEEG and parcellated into 68 cortical nodes.",
+  "description": "A source-localized BIDS-EEG derivative of high-density scalp EEG from 36 individuals with Fragile X Syndrome and 39 age- and sex-matched typically developing controls. Participants passively listened to 200 auditory chirp stimuli, a 0-100 Hz amplitude-modulated pink-noise sweep. Data are single-trial epochs of depth-weighted minimum-norm source estimates parcellated into 68 Desikan-Killiany cortical nodes, supporting study of frontal hyperactivation, gamma desynchrony and auditory hypersensitivity.",
+  "methods_description": "Original 128-channel HydroCel EGI NetAmp 400 EEG was recorded at 1000 Hz during diotic presentation of 200 chirps (65 dB SPL) while participants watched a silent video. Preprocessing used 0.5-120 Hz bandpass and 60 Hz notch filtering, BESA spherical-spline interpolation, extended-infomax ICA in EEGLAB, average reference, and epoching from -500 to 2750 ms, resampled to 500 Hz. Sources were estimated with Brainstorm/OpenMEEG depth-weighted MNE on an ICBM152 BEM and parcellated into 68 cortical nodes. Results were converted to BrainVision format with MNE-Python and pybv.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,7 +22,11 @@
     },
     {
       "term": "Fragile X Syndrome",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005600"
+    },
+    {
+      "term": "source localization"
     },
     {
       "term": "auditory chirp"
@@ -31,25 +35,16 @@
       "term": "gamma oscillations"
     },
     {
-      "term": "source localization"
-    },
-    {
       "term": "auditory hypersensitivity"
-    },
-    {
-      "term": "frontal cortex"
-    },
-    {
-      "term": "gamma desynchrony"
     },
     {
       "term": "minimum-norm estimation"
     },
     {
-      "term": "auditory evoked potentials"
+      "term": "Desikan-Killiany parcellation"
     },
     {
-      "term": "neurodevelopmental disorder"
+      "term": "intellectual disability"
     }
   ],
   "related_identifiers": [
@@ -109,5 +104,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f5b195eb21140f42510a3dacbebafa3648254e0b8528cc8d7fac3f83a36780a5"
+  "source_hash": "35240bdf77913d5d028f54ef707e4dab731fcf2009f6331b15a204a90df4f57d"
 }
