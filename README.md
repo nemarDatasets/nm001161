@@ -16,6 +16,10 @@ Source-localized BIDS-EEG derivative (`BIDS 1.10.0`, `DatasetType: derivative`, 
 - **Upstream preprocessing and cortical source localization (`500.0 Hz`, `68` Desikan-Killiany nodes):** Zero-phase `0.5`–`120 Hz` bandpass and `60 Hz` notch filtering, spherical-spline bad-channel interpolation in `BESA 6.1`, ocular/cardiac/muscle artifact removal via extended-infomax ICA in `EEGLAB 2021a`, average re-referencing, segmentation into `-500` to `+2750 ms` (`1,626`-sample) artifact-free trials resampled to `500.0 Hz`, and depth-weighted minimum-norm estimation (`wMNE`) in `Brainstorm` / `OpenMEEG` (`ICBM152` 3-shell BEM, `15,002` cortical vertices parcellated into `68` Desikan-Killiany cortical nodes: `banksstsL/R` through `transversetemporalL/R`).
 - **Source-node units (`units: n/a` in `*_channels.tsv`):** Because the `68` channels represent Brainstorm depth-weighted MNE cortical source dipole time series rather than scalp voltages and the upstream EEGLAB `.set` export carries no explicit physical unit string, `units` in all `75` `*_channels.tsv` files is set to `n/a` (note that `pybv` requires a nominal `µV` unit token with `0.1` resolution in `.vhdr` `[Channel Infos]` so MNE/BrainVision readers recover the exact upstream `.set` `float32` values to `6.0e-08` relative precision).
 
+## Channel type (since version 1.0.7)
+
+All `68` channels are typed `MISC`, because they are computed source signals and not electrode signals. Programs that select channels by type therefore find no EEG channel in this dataset; select the `MISC` channels instead. Up to version 1.0.6 they were typed `EEG`.
+
 ## Citation, licence, and ethics (`2026-12-06`)
 
 - **Source dataset (`SourceDatasets`):** Ernest V. Pedapati (2025). *Frontal Cortex Hyperactivation and Gamma Desynchrony in Fragile X Syndrome: Correlates of Auditory Hypersensitivity* (`v1`). Zenodo, `https://doi.org/10.5281/zenodo.14967041`.

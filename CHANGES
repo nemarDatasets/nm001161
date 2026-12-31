@@ -1,3 +1,6 @@
+1.0.7	2026-12-31
+  - Channel type of the 68 cortical source nodes changed from EEG to MISC in all 75 channels.tsv files, because they are computed signals and not electrode signals; EEGChannelCount 0 and MiscChannelCount 68 in all 75 eeg.json files. README: note on the channel type. Recordings unchanged.
+
 1.0.6	2026-12-21
   - Aligned CHANGES 1.0.3 IRB reference dash (IRB 2015–8425) with the verbatim approval text in dataset_description.json and README, and clarified the 1.0.0 summary to describe the source-localized derivative time series.
 
